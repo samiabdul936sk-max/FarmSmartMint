@@ -1,0 +1,14 @@
+# Copy this file to .env and fill in your PostgreSQL password
+
+# Change "yourpassword" to your actual PostgreSQL password
+DATABASE_URL=postgresql://postgres:yourpassword@localhost:5432/farmsmartmint
+
+# Any random string (used for password security)
+SESSION_SECRET=farmsmartmint-secret-key-2024
+
+# Server port (default 3000)
+PORT=3000
+
+# Optional: Resend API key for emails (get free at resend.com)
+# Leave blank to disable emails
+RESEND_API_KEY=
